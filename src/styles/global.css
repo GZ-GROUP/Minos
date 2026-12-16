@@ -126,5 +126,15 @@ button {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* Loading spinners still need to communicate activity. */
+  .button__spinner,
+  .state-message__spinner,
+  .file-selector__spinner {
+    animation-duration: 0.9s !important;
+    animation-iteration-count: infinite !important;
   }
 }

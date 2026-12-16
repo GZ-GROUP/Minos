@@ -20,6 +20,7 @@ pub const INTEGRATED_APP_IDS: &[&str] = &[
     "my-files",
     "my-network",
     "my-pc",
+    "my-remote-servers",
     "pdf-to-word",
     "ping-pong",
     "processes",

@@ -1,0 +1,315 @@
+{
+  "name": "Mis servidores remotos",
+  "description": "Administra servidores remotos por SSH: archivos, monitoreo, procesos, respaldos, red y terminal.",
+  "title": "Mis servidores remotos",
+  "subtitle": "Administración SSH desde Minos",
+  "groups": {
+    "connection": "Conexión",
+    "diagnostics": "Diagnóstico",
+    "data": "Datos",
+    "tools": "Herramientas"
+  },
+  "servers": "Servidores",
+  "notAvailable": "No disponible",
+  "emptyServers": "Aún no hay servidores guardados.",
+  "fields": {
+    "name": "Nombre",
+    "host": "Host",
+    "username": "Usuario",
+    "port": "Puerto",
+    "status": "Estado",
+    "password": "Contraseña",
+    "newPassword": "Nueva contraseña (deja vacío para conservar)",
+    "actions": "Acciones",
+    "updated": "Actualizado",
+    "session": "Sesión",
+    "server": "Servidor",
+    "home": "Inicio",
+    "kind": "Tipo",
+    "description": "Descripción",
+    "result": "Resultado",
+    "date": "Fecha",
+    "size": "Tamaño",
+    "created": "Creado",
+    "checksum": "SHA-256",
+    "text": "Texto",
+    "generated": "Generado",
+    "pid": "PID",
+    "protocol": "Protocolo"
+  },
+  "status": {
+    "checking": "Comprobando",
+    "online": "En línea",
+    "offline": "Sin conexión",
+    "connecting": "Conectando",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "error": "Error"
+  },
+  "os": {
+    "unknown": "Sistema no detectado",
+    "linux": "Linux",
+    "macos": "macOS",
+    "windows": "Windows"
+  },
+  "actions": {
+    "add": "Agregar servidor",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "connect": "Conectar",
+    "password": "Guardar contraseña",
+    "pingAll": "Comprobar todos",
+    "disconnect": "Desconectar",
+    "reconnect": "Reconectar",
+    "restart": "Reiniciar",
+    "closeSession": "Cerrar sesión",
+    "start": "Iniciar",
+    "stop": "Detener",
+    "clear": "Limpiar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "cancel": "Cancelar",
+    "mkdir": "Nueva carpeta",
+    "copy": "Copiar",
+    "upload": "Subir",
+    "download": "Descargar",
+    "check": "Comprobar",
+    "manage": "Administrar",
+    "restore": "Restaurar",
+    "createBackup": "Crear respaldo",
+    "scan": "Escanear",
+    "deleteSelected": "Eliminar seleccionados",
+    "refresh": "Actualizar",
+    "export": "Exportar",
+    "saveRemote": "Guardar en servidor",
+    "list": "Listar"
+  },
+  "secret": {
+    "saved": "Guardada",
+    "missing": "Sin guardar",
+    "title": "Contraseña de {{name}}",
+    "notStored": "El llavero del sistema no está disponible, por eso la contraseña no se guardó. Vuelve a escribirla al conectar.",
+    "requiredTitle": "Conectar a {{name}}",
+    "requiredMessage": "No hay una contraseña guardada para este servidor. Si el llavero no está disponible, no se conservará."
+  },
+  "validation": {
+    "name": "Escribe un nombre para el servidor.",
+    "host": "Escribe una dirección IP o un nombre de host.",
+    "username": "Escribe un usuario.",
+    "port": "El puerto debe estar entre 1 y 65535.",
+    "password": "Escribe una contraseña.",
+    "backupPath": "Escribe la ruta remota que quieres respaldar.",
+    "protocol": "Usa \"ssh\" (Linux/macOS) o \"winrm\" (Windows).",
+    "studentIdentifier": "Escribe el identificador del estudiante."
+  },
+  "delete": {
+    "title": "¿Eliminar {{name}}?",
+    "message": "Se eliminará el servidor y su contraseña local. El historial existente se conserva."
+  },
+  "errors": {
+    "title": "Error del servidor remoto"
+  },
+  "session": {
+    "title": "Conexión",
+    "details": "Sesión",
+    "help": "Usa las pestañas siguientes para trabajar en este servidor. La sesión permanece abierta hasta que la cierres.",
+    "connectedTo": "Conectado a {{name}}",
+    "disconnectedHint": "Selecciona un servidor para abrir una sesión SSH.",
+    "backToServers": "Cerrar conexión",
+    "required": "Conecta a un servidor para usar esta herramienta.",
+    "disconnectedFrom": "Desconectado de {{name}}",
+    "disconnected": "Desconectado del servidor."
+  },
+  "security": {
+    "title": "Clave del host",
+    "newHost": "Primera conexión: clave registrada",
+    "knownHost": "Clave de host conocida",
+    "accept": "Confirmar",
+    "accepted": "Clave del host guardada.",
+    "changedTitle": "La clave del host cambió",
+    "changedMessage": "El servidor presentó una clave diferente. Acepta solo si la verificaste con el administrador del servidor. Nueva huella: {{fingerprint}}",
+    "changedAccept": "Aceptar nueva clave"
+  },
+  "system": {
+    "title": "Información del sistema",
+    "hostname": "Nombre del equipo",
+    "os": "Sistema operativo",
+    "version": "Versión",
+    "arch": "Arquitectura",
+    "cpu": "Procesador",
+    "memory": "Memoria instalada"
+  },
+  "monitor": {
+    "title": "Monitoreo",
+    "help": "Muestreo en vivo de CPU, memoria y disco. La gráfica conserva las últimas 60 muestras.",
+    "running": "Monitoreo activo",
+    "stopped": "Monitoreo detenido",
+    "lastSample": "Última muestra: {{time}}",
+    "interval": "Intervalo (ms)",
+    "history": "historial",
+    "empty": "Inicia el monitoreo para ver métricas en vivo."
+  },
+  "metrics": {
+    "title": "Métricas actuales",
+    "cpu": "CPU",
+    "ram": "RAM",
+    "disk": "Disco",
+    "memory": "Memoria"
+  },
+  "files": {
+    "title": "Archivos",
+    "help": "Explora la carpeta personal remota. Selecciona un archivo para copiarlo o descargarlo; las transferencias muestran su progreso en la hoja Transferencias.",
+    "hidden": "Mostrar ocultos",
+    "empty": "Esta carpeta está vacía.",
+    "mkdirTitle": "Nueva carpeta remota",
+    "newFolder": "nueva-carpeta",
+    "copyTitle": "Copiar {{name}}",
+    "copyMessage": "Elige qué hacer si el destino ya existe.",
+    "overwrite": "Sobrescribir",
+    "createCopy": "Crear copia"
+  },
+  "transfers": {
+    "title": "Transferencias",
+    "help": "Progreso, velocidad y verificación SHA-256 de subidas y descargas.",
+    "empty": "No hay transferencias en esta sesión.",
+    "clearTitle": "¿Limpiar transferencias?",
+    "clearMessage": "Se quitarán de esta vista los registros de las transferencias de esta sesión.",
+    "upload": "Subida",
+    "download": "Descarga",
+    "completedAt": "Completada: {{time}}",
+    "duration": "Duración: {{duration}}",
+    "avgSpeed": "Prom. {{speed}}",
+    "eta": "Restante {{eta}}",
+    "checksumOk": "Suma verificada",
+    "checksumBad": "La suma no coincide"
+  },
+  "transferStatus": {
+    "running": "Transfiriendo",
+    "paused": "En pausa",
+    "completed": "Completada",
+    "error": "Fallida",
+    "cancelled": "Cancelada"
+  },
+  "processes": {
+    "title": "Procesos",
+    "empty": "No se reportaron procesos.",
+    "stopTitle": "¿Detener {{name}}?",
+    "stopMessage": "El proceso {{pid}} recibirá una señal de terminación.",
+    "terminate": "Terminar",
+    "force": "Forzar"
+  },
+  "services": {
+    "title": "Servicios",
+    "empty": "No se reportaron servicios.",
+    "actionTitle": "Administrar {{name}}",
+    "actionMessage": "Estado actual: {{state}}. Elige una acción."
+  },
+  "network": {
+    "title": "Redes",
+    "interfacesTab": "Drivers de red",
+    "diagnosticsTab": "Ping y puertos",
+    "diagnosticsHelp": "Comprueba puertos TCP y ping ICMP desde el servidor remoto.",
+    "checkTitle": "Comprobación TCP y ping",
+    "timeout": "Tiempo de espera (ms)",
+    "interfaces": "Interfaces",
+    "empty": "No se reportaron interfaces.",
+    "ip": "IP",
+    "gateway": "Puerta de enlace",
+    "dns": "DNS",
+    "port": {
+      "accepted": "Puerto abierto",
+      "rejected": "Puerto cerrado",
+      "indeterminate": "Desconocido"
+    },
+    "rtt": "RTT",
+    "method": "Método"
+  },
+  "terminal": {
+    "title": "Terminal",
+    "help": "Shell interactivo sobre SSH. Permanece abierto al cambiar de hoja y se cierra al cerrar la conexión.",
+    "open": "Shell abierto",
+    "closed": "Shell cerrado",
+    "reopen": "Reabrir shell",
+    "hint": "Haz clic dentro de la terminal para escribir. Escape se envía al shell."
+  },
+  "backups": {
+    "title": "Respaldos",
+    "createTitle": "Crear respaldo",
+    "path": "Ruta remota",
+    "empty": "No hay respaldos de este servidor.",
+    "restoreTitle": "¿Restaurar {{name}}?",
+    "restoreMessage": "Se creará una copia en una nueva ubicación; los archivos existentes no se sobrescriben.",
+    "deleteTitle": "¿Eliminar el respaldo {{name}}?",
+    "deleteMessage": "Se eliminará la copia local. Los archivos remotos no se afectan.",
+    "restored": "Respaldo restaurado",
+    "restoredTo": "Restaurado en {{path}}"
+  },
+  "optimizer": {
+    "title": "Optimizador",
+    "help": "Escanea solo carpetas temporales conocidas dentro del inicio remoto. No se elimina nada hasta que confirmes.",
+    "empty": "Ejecuta un escaneo para ver archivos temporales.",
+    "confirmTitle": "¿Eliminar {{count}} archivos?",
+    "confirmMessage": "Solo se eliminarán las rutas listadas. Se liberarán {{bytes}}.",
+    "planTitle": "Plan de limpieza",
+    "planHelp": "Revisa cada ruta bajo {{home}} y selecciona qué eliminar.",
+    "selectAll": "Seleccionar todo",
+    "deselectAll": "Deseleccionar todo",
+    "selectedSummary": "{{count}} seleccionados · {{bytes}}",
+    "result": "Se eliminaron {{count}} archivos · {{bytes}} liberados",
+    "partialFailure": "Algunos archivos no se pudieron eliminar"
+  },
+  "history": {
+    "title": "Historial",
+    "filters": "Filtros del historial",
+    "allServers": "Todos los servidores",
+    "onlyThisSession": "Solo esta sesión",
+    "searchLabel": "Buscar",
+    "search": "Buscar descripción",
+    "anyResult": "Cualquier resultado",
+    "success": "Correcto",
+    "failed": "Con error",
+    "empty": "No hay eventos que coincidan con los filtros."
+  },
+  "report": {
+    "title": "Reporte de {{name}}",
+    "titleShort": "Reporte",
+    "help": "Información del sistema, métricas actuales y eventos recientes. Exportar guarda un archivo TXT.",
+    "events": "Eventos recientes",
+    "savedRemote": "Informe guardado en {{path}}",
+    "pendingSync": "Pendientes por sincronizar"
+  },
+  "student": {
+    "title": "Identidad del estudiante",
+    "name": "Nombre",
+    "group": "Grupo",
+    "identifier": "Identificador",
+    "edit": "Estudiante",
+    "notConfigured": "Estudiante no configurado"
+  },
+  "lab": {
+    "title": "Entorno de laboratorio",
+    "prepare": "Preparar entorno",
+    "prepared": "Entorno preparado en {{path}}"
+  },
+  "activity": {
+    "title": "Actividad del laboratorio",
+    "pending": "{{count}} pendientes",
+    "sync": "Sincronizar actividad",
+    "syncResult": "{{synced}} registros sincronizados, {{pending}} pendientes"
+  },
+  "recovery": {
+    "title": "Recuperación",
+    "help": "Lista archivos de una ruta revelada por el docente y descárgalos con verificación SHA-256.",
+    "path": "Ruta revelada",
+    "files": "Archivos recuperables",
+    "empty": "No hay archivos en la ruta revelada.",
+    "checksumOk": "SHA-256 verificado",
+    "checksumBad": "SHA-256 no coincide"
+  },
+  "summary": {
+    "title": "Resumen de equipos",
+    "empty": "Todavía no hay métricas de los servidores.",
+    "prepareAll": "Preparar todos los entornos",
+    "prepareResult": "Correctos: {{ok}}. Fallidos: {{failed}}. {{detail}}"
+  }
+}

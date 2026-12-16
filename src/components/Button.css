@@ -86,17 +86,19 @@
 }
 
 /* States */
-.button:hover:not(:disabled) {
-  transform: translateY(-2px);
-}
+@media (hover: hover) and (pointer: fine) {
+  .button:hover:not(:disabled) {
+    transform: translateY(-2px);
+  }
 
-.button--secondary:hover:not(:disabled) {
-  box-shadow: var(--clay-shadow-hover);
-}
+  .button--secondary:hover:not(:disabled) {
+    box-shadow: var(--clay-shadow-hover);
+  }
 
-.button--ghost:hover:not(:disabled) {
-  background: var(--color-surface-raised);
-  box-shadow: var(--clay-shadow-sm);
+  .button--ghost:hover:not(:disabled) {
+    background: var(--color-surface-raised);
+    box-shadow: var(--clay-shadow-sm);
+  }
 }
 
 .button:active:not(:disabled) {

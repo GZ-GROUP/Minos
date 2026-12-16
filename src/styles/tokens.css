@@ -25,6 +25,10 @@
   --color-danger-text: #b91c1c;
   --color-backdrop: rgba(81, 44, 76, 0.35);
 
+  /* Terminal: kept dark for ANSI legibility, tinted per theme */
+  --terminal-bg: #151515;
+  --terminal-fg: #e8e8e8;
+
   /* Clay shadows: outer drop + inset highlight (top-left) + inset shade (bottom-right) */
   --clay-shadow:
     8px 10px 20px rgba(81, 44, 76, 0.18),
@@ -104,6 +108,9 @@
   --color-warning-text: #fbbf24;
   --color-danger-text: #f87171;
   --color-backdrop: rgba(10, 4, 9, 0.6);
+
+  --terminal-bg: #1b1119;
+  --terminal-fg: #fee8be;
 
   --clay-shadow:
     8px 10px 22px rgba(0, 0, 0, 0.45),

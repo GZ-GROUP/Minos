@@ -24,6 +24,7 @@ Minos starts empty: open the menu on the logo and choose **Marketplace** to inst
 | Share over SCP | Available |
 | Processes | Available |
 | My PC | Available |
+| My Remote Servers | Available |
 | My Network | Available |
 | My Disks | Available |
 | My Files | Available |

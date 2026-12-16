@@ -33,11 +33,15 @@ russh-sftp = "3"
 zip = { version = "9", default-features = false, features = ["deflate"] }
 qrcode = { version = "0.14", default-features = false, features = ["svg"] }
 uuid = { version = "1", features = ["v4"] }
-tokio = { version = "1", features = ["fs", "io-util", "time", "net"] }
+tokio = { version = "1", features = ["fs", "io-util", "time", "net", "sync", "rt", "macros"] }
 reqwest = { version = "0.13", default-features = false, features = ["native-tls"] }
 semver = "1"
 url = "2"
-
+rusqlite = { version = "0.32", features = ["bundled"] }
+thiserror = "2"
+sha2 = "0.10"
+async-trait = "0.1"
+zeroize = "1"
 
 # Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
 [profile.release]
@@ -47,7 +51,14 @@ opt-level = 3
 panic = "abort"
 strip = true
 
+[target.'cfg(target_os = "linux")'.dependencies]
+keyring = { version = "3", features = ["linux-native-sync-persistent", "crypto-rust"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+keyring = { version = "3", features = ["apple-native"] }
+
 [target."cfg(windows)".dependencies]
+keyring = { version = "3", features = ["windows-native"] }
 windows-sys = { version = "0.61", features = ["Win32_Globalization"] }
 winreg = "0.56"
 

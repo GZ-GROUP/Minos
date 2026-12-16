@@ -27,6 +27,9 @@ pub enum ErrorCode {
     InvalidModule,
     UnsupportedPlatform,
     RateLimited,
+    DuplicateName,
+    KeychainUnavailable,
+    TransferCancelled,
     Io,
 }
 
@@ -34,6 +37,8 @@ pub enum ErrorCode {
 pub struct AppError {
     pub code: ErrorCode,
     pub message: String,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub fingerprint: Option<String>,
 }
 
 impl AppError {
@@ -41,6 +46,19 @@ impl AppError {
         Self {
             code,
             message: message.into(),
+            fingerprint: None,
+        }
+    }
+
+    pub fn with_fingerprint(
+        code: ErrorCode,
+        message: impl Into<String>,
+        fingerprint: impl Into<String>,
+    ) -> Self {
+        Self {
+            code,
+            message: message.into(),
+            fingerprint: Some(fingerprint.into()),
         }
     }
 }
@@ -67,5 +85,34 @@ impl From<lopdf::Error> for AppError {
         }
     }
 }
+
+impl From<rusqlite::Error> for AppError {
+    fn from(error: rusqlite::Error) -> Self {
+        let code = match &error {
+            rusqlite::Error::QueryReturnedNoRows => ErrorCode::NotFound,
+            rusqlite::Error::SqliteFailure(failure, _)
+                if failure.code == rusqlite::ErrorCode::ConstraintViolation =>
+            {
+                ErrorCode::Exists
+            }
+            _ => ErrorCode::Io,
+        };
+        Self::new(code, error.to_string())
+    }
+}
+
+impl From<serde_json::Error> for AppError {
+    fn from(error: serde_json::Error) -> Self {
+        Self::new(ErrorCode::Io, error.to_string())
+    }
+}
+
+impl std::fmt::Display for AppError {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        formatter.write_str(&self.message)
+    }
+}
+
+impl std::error::Error for AppError {}
 
 pub type AppResult<T> = Result<T, AppError>;

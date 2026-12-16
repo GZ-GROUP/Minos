@@ -4,6 +4,7 @@ import i18n from "../i18n";
 export interface AppError {
   code: string;
   message: string;
+  fingerprint?: string;
 }
 
 export function errorCode(error: unknown): string {
@@ -15,6 +16,12 @@ export function errorCode(error: unknown): string {
 export function errorDetail(error: unknown): string | undefined {
   const message = (error as Partial<AppError> | null)?.message;
   return typeof message === "string" && message ? message : undefined;
+}
+
+/** New host key fingerprint attached to host-key-change errors. */
+export function errorFingerprint(error: unknown): string | undefined {
+  const fingerprint = (error as Partial<AppError> | null)?.fingerprint;
+  return typeof fingerprint === "string" && fingerprint ? fingerprint : undefined;
 }
 
 /** Friendly, translated message for any command error (common "errors" keys). */

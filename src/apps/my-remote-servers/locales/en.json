@@ -1,0 +1,315 @@
+{
+  "name": "My Remote Servers",
+  "description": "Manage remote servers over SSH: files, monitoring, processes, backups, network tools and terminal.",
+  "title": "My Remote Servers",
+  "subtitle": "SSH administration from Minos",
+  "groups": {
+    "connection": "Connection",
+    "diagnostics": "Diagnostics",
+    "data": "Data",
+    "tools": "Tools"
+  },
+  "servers": "Servers",
+  "notAvailable": "Not available",
+  "emptyServers": "No servers saved yet.",
+  "fields": {
+    "name": "Name",
+    "host": "Host",
+    "username": "User",
+    "port": "Port",
+    "status": "Status",
+    "password": "Password",
+    "newPassword": "New password (leave blank to keep)",
+    "actions": "Actions",
+    "updated": "Updated",
+    "session": "Session",
+    "server": "Server",
+    "home": "Home",
+    "kind": "Kind",
+    "description": "Description",
+    "result": "Result",
+    "date": "Date",
+    "size": "Size",
+    "created": "Created",
+    "checksum": "SHA-256",
+    "text": "Text",
+    "generated": "Generated",
+    "pid": "PID",
+    "protocol": "Protocol"
+  },
+  "status": {
+    "checking": "Checking",
+    "online": "Online",
+    "offline": "Offline",
+    "connecting": "Connecting",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "error": "Error"
+  },
+  "os": {
+    "unknown": "System not detected",
+    "linux": "Linux",
+    "macos": "macOS",
+    "windows": "Windows"
+  },
+  "actions": {
+    "add": "Add server",
+    "edit": "Edit",
+    "delete": "Delete",
+    "connect": "Connect",
+    "password": "Set password",
+    "pingAll": "Check all",
+    "disconnect": "Disconnect",
+    "reconnect": "Reconnect",
+    "restart": "Restart",
+    "closeSession": "Close session",
+    "start": "Start",
+    "stop": "Stop",
+    "clear": "Clear",
+    "pause": "Pause",
+    "resume": "Resume",
+    "cancel": "Cancel",
+    "mkdir": "New folder",
+    "copy": "Copy",
+    "upload": "Upload",
+    "download": "Download",
+    "check": "Check",
+    "manage": "Manage",
+    "restore": "Restore",
+    "createBackup": "Create backup",
+    "scan": "Scan",
+    "deleteSelected": "Delete selected",
+    "refresh": "Refresh",
+    "export": "Export",
+    "saveRemote": "Save to server",
+    "list": "List"
+  },
+  "secret": {
+    "saved": "Saved",
+    "missing": "Not saved",
+    "title": "Password for {{name}}",
+    "notStored": "The system keychain is unavailable, so the password was not stored. Enter it again when connecting.",
+    "requiredTitle": "Connect to {{name}}",
+    "requiredMessage": "No password is saved for this server. It will not be persisted if the keychain is unavailable."
+  },
+  "validation": {
+    "name": "Enter a server name.",
+    "host": "Enter an IP address or host name.",
+    "username": "Enter a user name.",
+    "port": "Port must be between 1 and 65535.",
+    "password": "Enter a password.",
+    "backupPath": "Enter the remote path you want to back up.",
+    "protocol": "Use \"ssh\" (Linux/macOS) or \"winrm\" (Windows).",
+    "studentIdentifier": "Enter the student identifier."
+  },
+  "delete": {
+    "title": "Delete {{name}}?",
+    "message": "The server and its local password entry will be removed. Existing history is kept."
+  },
+  "errors": {
+    "title": "Remote server error"
+  },
+  "session": {
+    "title": "Connection",
+    "details": "Session",
+    "help": "Use the tabs below to work on this server. The session stays open until you close it.",
+    "connectedTo": "Connected to {{name}}",
+    "disconnectedHint": "Select a server to open an SSH session.",
+    "backToServers": "Close connection",
+    "required": "Connect to a server to use this tool.",
+    "disconnectedFrom": "Disconnected from {{name}}",
+    "disconnected": "Disconnected from the server."
+  },
+  "security": {
+    "title": "Host key",
+    "newHost": "First connection: key recorded",
+    "knownHost": "Known host key",
+    "accept": "Acknowledge",
+    "accepted": "Host key saved.",
+    "changedTitle": "Host key changed",
+    "changedMessage": "The server presented a different key. Only accept if you verified it with the server administrator. New fingerprint: {{fingerprint}}",
+    "changedAccept": "Accept new key"
+  },
+  "system": {
+    "title": "System information",
+    "hostname": "Host name",
+    "os": "Operating system",
+    "version": "Version",
+    "arch": "Architecture",
+    "cpu": "Processor",
+    "memory": "Installed memory"
+  },
+  "monitor": {
+    "title": "Monitoring",
+    "help": "Live CPU, memory and disk sampling. The chart keeps the last 60 samples.",
+    "running": "Monitoring active",
+    "stopped": "Monitoring stopped",
+    "lastSample": "Last sample: {{time}}",
+    "interval": "Interval (ms)",
+    "history": "history",
+    "empty": "Start monitoring to see live metrics."
+  },
+  "metrics": {
+    "title": "Current metrics",
+    "cpu": "CPU",
+    "ram": "RAM",
+    "disk": "Disk",
+    "memory": "Memory"
+  },
+  "files": {
+    "title": "Files",
+    "help": "Browse the remote home folder. Select a file to copy or download it; the Transfers sheet shows live progress.",
+    "hidden": "Show hidden",
+    "empty": "This folder is empty.",
+    "mkdirTitle": "New remote folder",
+    "newFolder": "new-folder",
+    "copyTitle": "Copy {{name}}",
+    "copyMessage": "Choose how to handle an existing destination.",
+    "overwrite": "Overwrite",
+    "createCopy": "Create copy"
+  },
+  "transfers": {
+    "title": "Transfers",
+    "help": "Progress, speed and SHA-256 verification for uploads and downloads.",
+    "empty": "No transfers in this session.",
+    "clearTitle": "Clear transfers?",
+    "clearMessage": "Transfer records from this session will be removed from this view.",
+    "upload": "Upload",
+    "download": "Download",
+    "completedAt": "Completed at {{time}}",
+    "duration": "Duration: {{duration}}",
+    "avgSpeed": "Avg {{speed}}",
+    "eta": "ETA {{eta}}",
+    "checksumOk": "Checksum verified",
+    "checksumBad": "Checksum mismatch"
+  },
+  "transferStatus": {
+    "running": "Transferring",
+    "paused": "Paused",
+    "completed": "Completed",
+    "error": "Failed",
+    "cancelled": "Cancelled"
+  },
+  "processes": {
+    "title": "Processes",
+    "empty": "No processes reported.",
+    "stopTitle": "Stop {{name}}?",
+    "stopMessage": "Process {{pid}} will receive a termination signal.",
+    "terminate": "Terminate",
+    "force": "Force"
+  },
+  "services": {
+    "title": "Services",
+    "empty": "No services reported.",
+    "actionTitle": "Manage {{name}}",
+    "actionMessage": "Current state: {{state}}. Choose an action."
+  },
+  "network": {
+    "title": "Network",
+    "interfacesTab": "Network drivers",
+    "diagnosticsTab": "Ping & ports",
+    "diagnosticsHelp": "Check TCP port reachability and ICMP ping from the remote host.",
+    "checkTitle": "TCP and ping check",
+    "timeout": "Timeout (ms)",
+    "interfaces": "Interfaces",
+    "empty": "No interfaces reported.",
+    "ip": "IP",
+    "gateway": "Gateway",
+    "dns": "DNS",
+    "port": {
+      "accepted": "Port open",
+      "rejected": "Port closed",
+      "indeterminate": "Unknown"
+    },
+    "rtt": "RTT",
+    "method": "Method"
+  },
+  "terminal": {
+    "title": "Terminal",
+    "help": "Interactive shell over SSH. It stays open when you switch sheets and closes with the connection.",
+    "open": "Shell open",
+    "closed": "Shell closed",
+    "reopen": "Reopen shell",
+    "hint": "Click inside the terminal to type. Escape stays inside the shell."
+  },
+  "backups": {
+    "title": "Backups",
+    "createTitle": "Create backup",
+    "path": "Remote path",
+    "empty": "No backups for this server.",
+    "restoreTitle": "Restore {{name}}?",
+    "restoreMessage": "A copy will be created in a new location; existing files are not overwritten.",
+    "deleteTitle": "Delete backup {{name}}?",
+    "deleteMessage": "The local copy will be removed. Remote files are not affected.",
+    "restored": "Backup restored",
+    "restoredTo": "Restored to {{path}}"
+  },
+  "optimizer": {
+    "title": "Optimizer",
+    "help": "Scans only known temporary folders inside the remote home. Nothing is deleted until you confirm.",
+    "empty": "Run a scan to see temporary files.",
+    "confirmTitle": "Delete {{count}} files?",
+    "confirmMessage": "Only the listed paths will be removed. {{bytes}} will be freed.",
+    "planTitle": "Cleanup plan",
+    "planHelp": "Review each path under {{home}} and select what to delete.",
+    "selectAll": "Select all",
+    "deselectAll": "Deselect all",
+    "selectedSummary": "{{count}} selected · {{bytes}}",
+    "result": "Removed {{count}} files · {{bytes}} freed",
+    "partialFailure": "Some files could not be removed"
+  },
+  "history": {
+    "title": "History",
+    "filters": "History filters",
+    "allServers": "All servers",
+    "onlyThisSession": "Only this session",
+    "searchLabel": "Search",
+    "search": "Search description",
+    "anyResult": "Any result",
+    "success": "Succeeded",
+    "failed": "Failed",
+    "empty": "No events match the filters."
+  },
+  "report": {
+    "title": "Report for {{name}}",
+    "titleShort": "Report",
+    "help": "System information, current metrics and recent events. Export saves a TXT file.",
+    "events": "Recent events",
+    "savedRemote": "Report saved to {{path}}",
+    "pendingSync": "Pending to sync"
+  },
+  "student": {
+    "title": "Student identity",
+    "name": "Name",
+    "group": "Group",
+    "identifier": "Identifier",
+    "edit": "Student",
+    "notConfigured": "Student not configured"
+  },
+  "lab": {
+    "title": "Lab workspace",
+    "prepare": "Prepare workspace",
+    "prepared": "Workspace prepared at {{path}}"
+  },
+  "activity": {
+    "title": "Lab activity",
+    "pending": "{{count}} pending",
+    "sync": "Sync activity",
+    "syncResult": "{{synced}} synced records, {{pending}} pending"
+  },
+  "recovery": {
+    "title": "Recovery",
+    "help": "List files from a teacher-revealed path and download them with SHA-256 verification.",
+    "path": "Revealed path",
+    "files": "Recoverable files",
+    "empty": "No files found in the revealed path.",
+    "checksumOk": "SHA-256 verified",
+    "checksumBad": "SHA-256 mismatch"
+  },
+  "summary": {
+    "title": "Server summary",
+    "empty": "Server metrics are not available yet.",
+    "prepareAll": "Prepare all workspaces",
+    "prepareResult": "Succeeded: {{ok}}. Failed: {{failed}}. {{detail}}"
+  }
+}

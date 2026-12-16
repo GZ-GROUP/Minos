@@ -20,7 +20,10 @@ export function AppView({ app, onBack }: AppViewProps) {
   useEffect(() => {
     backRef.current?.focus();
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && !document.querySelector("dialog[open]")) onBack();
+      if (event.key !== "Escape" || document.querySelector("dialog[open]")) return;
+      const target = event.target as HTMLElement | null;
+      if (target?.closest(".remote-terminal")) return;
+      onBack();
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);

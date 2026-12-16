@@ -1,0 +1,35 @@
+Minos - Reporte de raspi
+========================================
+
+Información general
+Equipo: 04-raspi
+Sistema operativo: Linux
+Versión: Debian GNU/Linux 13 (trixie)
+Arquitectura: aarch64
+Procesador: 
+Memoria instalada: 3980124160 bytes
+
+Métricas actuales
+CPU: Some(10.606060606060607)%
+RAM usada: Some(416206848) bytes
+Disco usado: Some(10011709440) bytes
+
+Últimos eventos de la sesión
+[1796167657488] connection | ok | connected
+[1796167700844] file | ok | created folder /home/admin/Videos/new-folder
+[1796167753335] transfer | ok | uploaded /home/admin/Videos/new-folder/Laboratorio No. 5 - Configuracion de VLAN.pdf
+[1796167795255] terminal | ok | terminal opened
+[1796167795302] terminal | ok | terminal opened
+[1796167804353] network | ok | tcp check google.com:22
+[1796167815989] network | ok | ping google.com
+[1796167844546] network | ok | tcp check 192.168.100.253:22
+[1796167844682] network | ok | ping 192.168.100.253
+[1796167848226] network | ok | tcp check 192.168.100.253:22
+[1796167848383] network | ok | ping 192.168.100.253
+[1796167859118] network | ok | tcp check 192.168.100.253:22
+[1796167859180] network | ok | ping 192.168.100.253
+[1796167861442] terminal | ok | terminal opened
+[1796167861484] terminal | ok | terminal opened
+[1796167900542] report | ok | report generated
+[1796167902011] report | ok | report generated
+[1796167903200] report | ok | report generated

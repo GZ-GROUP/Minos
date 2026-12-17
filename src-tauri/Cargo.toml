@@ -1,6 +1,6 @@
 [package]
 name = "minos"
-version = "1.0.0"
+version = "1.0.1"
 description = "A modular desktop toolbox"
 authors = ["Ian Lee"]
 edition = "2024"
